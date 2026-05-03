@@ -1,0 +1,13 @@
+node_modules
+dist
+build
+.env
+.env.local
+
+# Local JSON-backed storage (users, lessons, progress, admin requests)
+data/
+
+# Editor / OS noise
+.DS_Store
+*.log
+~$*
